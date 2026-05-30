@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.soulenergy.one)",
+      "Bash(pandoc \"/Users/madeleine/Downloads/soulenergy_homepage.docx\" -t plain)",
+      "Bash(python3 -c ' *)",
+      "WebSearch",
+      "WebFetch(domain:www.instagram.com)",
+      "WebFetch(domain:www.andie-simon.com)",
+      "mcp__d71ecff6-0858-4f27-bb45-2672313d73a8__get-design-thumbnail",
+      "mcp__d71ecff6-0858-4f27-bb45-2672313d73a8__get-design-content",
+      "mcp__d71ecff6-0858-4f27-bb45-2672313d73a8__start-editing-transaction",
+      "mcp__d71ecff6-0858-4f27-bb45-2672313d73a8__cancel-editing-transaction",
+      "mcp__d71ecff6-0858-4f27-bb45-2672313d73a8__generate-design",
+      "WebFetch(domain:help.blotato.com)",
+      "mcp__mcp-registry__search_mcp_registry",
+      "Bash(claude mcp *)",
+      "mcp__d71ecff6-0858-4f27-bb45-2672313d73a8__search-folders",
+      "mcp__d71ecff6-0858-4f27-bb45-2672313d73a8__create-folder",
+      "mcp__blotato__blotato_list_accounts",
+      "Skill(schedule)",
+      "Skill(schedule:*)",
+      "WebFetch(domain:www.bhava-breath.com)",
+      "mcp__d71ecff6-0858-4f27-bb45-2672313d73a8__create-design-from-candidate",
+      "mcp__d71ecff6-0858-4f27-bb45-2672313d73a8__move-item-to-folder",
+      "mcp__d71ecff6-0858-4f27-bb45-2672313d73a8__export-design",
+      "WebFetch(domain:9dbreathwork.de)",
+      "Bash(git -C \"/Users/madeleine/Desktop/Claude Code Soulenergy\" log --oneline -5)"
+    ]
+  }
+}

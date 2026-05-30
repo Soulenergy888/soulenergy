@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Angebote – Soulenergy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Questrial&display=swap" rel="stylesheet"/>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background-color: #f5f5f5; font-family: 'Questrial', sans-serif; color: #333; }
+    .section-header { background-color: #335650; padding: 50px 20px 40px; text-align: center; }
+    .section-header h1 { font-family: 'Anton', sans-serif; font-size: clamp(32px, 10vw, 56px); letter-spacing: 4px; color: #ffffff; text-transform: uppercase; }
+    .section-header p { color: #e9e8e8; font-size: clamp(14px, 4vw, 17px); margin-top: 14px; opacity: 0.85; max-width: 560px; margin: 14px auto 0; line-height: 1.7; }
+    .category-label { font-family: 'Anton', sans-serif; font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: #335650; text-align: center; margin: 40px 0 10px; }
+    .category-divider { width: 50px; height: 2px; background: #335650; margin: 0 auto 30px; }
+    .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; max-width: 1100px; margin: 0 auto; padding: 0 16px 50px; }
+    .cards-centered { justify-content: center; grid-template-columns: repeat(auto-fit, minmax(280px, 380px)); }
+    .card { background: #ffffff; border-radius: 4px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 2px 16px rgba(0,0,0,0.06); transition: transform 0.2s ease, box-shadow 0.2s ease; position: relative; }
+    .card:hover { transform: translateY(-4px); box-shadow: 0 8px 28px rgba(0,0,0,0.10); }
+    .card.coming-soon { opacity: 0.82; }
+    .coming-soon-badge { position: absolute; top: 16px; right: 16px; background: #e9e8e8; color: #335650; font-family: 'Anton', sans-serif; font-size: 10px; letter-spacing: 2px; text-transform: uppercase; padding: 5px 10px; border-radius: 2px; }
+    .card-top { background-color: #335650; padding: 24px 20px 18px; }
+    .card-top.light { background-color: #e9e8e8; }
+    .card-top.gradient { background: linear-gradient(135deg, #335650, #254440); }
+    .card-badge { display: inline-block; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: #e9e8e8; background: rgba(255,255,255,0.15); padding: 4px 10px; border-radius: 2px; margin-bottom: 12px; }
+    .card-top.light .card-badge { color: #335650; background: rgba(51,86,80,0.12); }
+    .card-top.light .card-title { color: #335650; }
+    .card-top.light .card-meta span { color: #335650; opacity: 0.7; }
+    .card-title { font-family: 'Anton', sans-serif; font-size: clamp(20px, 5vw, 26px); letter-spacing: 1px; color: #ffffff; line-height: 1.2; }
+    .card-meta { display: flex; gap: 16px; margin-top: 10px; flex-wrap: wrap; }
+    .card-meta span { font-size: 13px; color: #e9e8e8; opacity: 0.8; }
+    .card-body { padding: 20px; flex: 1; display: flex; flex-direction: column; }
+    .card-description { font-size: clamp(13px, 3.5vw, 15px); line-height: 1.7; color: #555; flex: 1; }
+    .card-price { font-family: 'Anton', sans-serif; font-size: clamp(24px, 6vw, 30px); color: #335650; margin: 16px 0 14px; }
+    .card-price span { font-family: 'Questrial', sans-serif; font-size: 13px; color: #888; margin-left: 4px; }
+    .btn { display: block; text-align: center; padding: 14px 20px; font-family: 'Anton', sans-serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; text-decoration: none; border-radius: 2px; transition: all 0.2s ease; cursor: pointer; border: none; }
+    .btn-primary { background-color: #335650; color: #ffffff; }
+    .btn-primary:hover { background-color: #254440; }
+    .btn-outline { border: 2px solid #335650; color: #335650; background: transparent; }
+    .btn-outline:hover { background-color: #335650; color: #ffffff; }
+    .btn-disabled { background: #e9e8e8; color: #aaa; cursor: not-allowed; }
+    .section-footer { background-color: #335650; padding: 40px 20px; text-align: center; }
+    .section-footer p { color: #e9e8e8; font-size: 15px; line-height: 1.7; max-width: 500px; margin: 0 auto 20px; opacity: 0.9; }
+    .section-footer a { display: inline-block; padding: 14px 32px; background: #e9e8e8; color: #335650; font-family: 'Anton', sans-serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; text-decoration: none; border-radius: 2px; }
+    @media (max-width: 480px) {
+      .cards-grid { grid-template-columns: 1fr; padding: 0 12px 40px; gap: 16px; }
+      .cards-centered { grid-template-columns: 1fr; }
+      .section-header { padding: 36px 16px 28px; }
+      .category-label { margin: 30px 0 10px; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="section-header">
+  <h1>Angebote</h1>
+  <p>Von der ersten Atemübung bis zur tiefen Transformation — hier findest du den richtigen Einstieg für dich.</p>
+</div>
+
+<p class="category-label">Kostenloser Einstieg</p>
+<div class="category-divider"></div>
+
+<div class="cards-grid cards-centered">
+  <div class="card">
+    <div class="card-top light">
+      <span class="card-badge">Kostenlos</span>
+      <div class="card-title">Kostenloser Atemguide</div>
+      <div class="card-meta"><span>PDF Download</span><span>Gratis</span></div>
+    </div>
+    <div class="card-body">
+      <p class="card-description">Dein erster Schritt in die Welt der bewussten Atmung. Im Guide erfährst du, wie dein Atem dein Nervensystem direkt beeinflusst — und bekommst einfache Übungen, die du sofort anwenden kannst.</p>
+      <div class="card-price">0 € <span>kostenlos</span></div>
+      <a href="https://www.soulenergy.one/kostenloseratemtest" class="btn btn-primary">Jetzt herunterladen</a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-top light">
+      <span class="card-badge">Kostenlos</span>
+      <div class="card-title">Kostenloses Kennenlernen</div>
+      <div class="card-meta"><span>30 Min.</span><span>Online</span></div>
+    </div>
+    <div class="card-body">
+      <p class="card-description">Du möchtest wissen, ob Atemarbeit das Richtige für dich ist? In diesem Gespräch lernst du mich kennen, wir schauen gemeinsam wo du gerade stehst — und was der nächste Schritt für dich sein könnte.</p>
+      <div class="card-price">0 € <span>kostenlos</span></div>
+      <a href="https://www.soulenergy.one/booking-calendar/kostenloses-kennenlernen?referral=service_list_widget" class="btn btn-primary">Jetzt buchen</a>
+    </div>
+  </div>
+</div>
+
+<p class="category-label">Angebote</p>
+<div class="category-divider"></div>
+
+<div class="cards-grid">
+  <div class="card">
+    <div class="card-top">
+      <span class="card-badge">Audio</span>
+      <div class="card-title">Der Atem als Anker</div>
+      <div class="card-meta"><span>5 Audios</span><span>Jederzeit verfügbar</span></div>
+    </div>
+    <div class="card-body">
+      <p class="card-description">Fünf geführte Atemübungen für deinen Alltag. Morgens, in der Mittagspause oder wenn du abends nicht runterkommst — dein Atem ist immer bei dir. Diese Audios zeigen dir wie du ihn nutzt.</p>
+      <div class="card-price">11 € <span>einmalig</span></div>
+      <a href="https://soulenergyderatemalsanker.netlify.app/" class="btn btn-outline">Jetzt kaufen</a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-top">
+      <span class="card-badge">1:1</span>
+      <div class="card-title">1:1 Session</div>
+      <div class="card-meta"><span>60–90 Min.</span><span>Online &amp; Präsenz</span></div>
+    </div>
+    <div class="card-body">
+      <p class="card-description">Eine individuelle Session ganz auf dich abgestimmt. Wir schauen gemeinsam was dein Nervensystem gerade braucht und arbeiten gezielt daran — mit Atemtraining, Körperarbeit oder einer Atemreise.</p>
+      <div class="card-price">111 € <span>/ Session</span></div>
+      <a href="https://soulenergy1zu1.netlify.app/" class="btn btn-outline">Mehr erfahren</a>
+    </div>
+  </div>
+  <div class="card coming-soon">
+    <span class="coming-soon-badge">Coming Soon</span>
+    <div class="card-top">
+      <span class="card-badge">Gruppe</span>
+      <div class="card-title">Atemreise Gruppe</div>
+      <div class="card-meta"><span>ca. 3 Std.</span><span>Gruppe</span></div>
+    </div>
+    <div class="card-body">
+      <p class="card-description">Eine tiefe, transformative Atemreise in der Gruppe — begleitet von Klangschalen. Viele Teilnehmerinnen beschreiben es als die intensivste Erfahrung, die sie je gemacht haben.</p>
+      <div class="card-price">55 €</div>
+      <a class="btn btn-disabled">Demnächst verfügbar</a>
+    </div>
+  </div>
+  <div class="card coming-soon">
+    <span class="coming-soon-badge">Coming Soon</span>
+    <div class="card-top">
+      <span class="card-badge">1:1 Intensiv</span>
+      <div class="card-title">Atemreise 1:1</div>
+      <div class="card-meta"><span>3–4 Std.</span><span>Persönlich</span></div>
+    </div>
+    <div class="card-body">
+      <p class="card-description">Die intensivste Form der Arbeit mit mir — eine persönliche Atemreise nur für dich. Tief, transformativ, mit voller Begleitung durch Klangschalen und meiner ganzen Präsenz.</p>
+      <div class="card-price">222 €</div>
+      <a class="btn btn-disabled">Demnächst verfügbar</a>
+    </div>
+  </div>
+  <div class="card coming-soon">
+    <span class="coming-soon-badge">Coming Soon</span>
+    <div class="card-top gradient">
+      <span class="card-badge">Premium</span>
+      <div class="card-title">Soul Reset Tages-Retreat</div>
+      <div class="card-meta"><span>1:1 Intensiv</span><span>Ganztägig</span></div>
+    </div>
+    <div class="card-body">
+      <p class="card-description">Ein ganzer Tag nur für dich. Atemarbeit, Klangschalen, Körper- und Nervensystemarbeit in voller Tiefe — intensiv, nachhaltig, transformativ. Für Frauen, die wirklich bereit sind.</p>
+      <div class="card-price">Preis folgt</div>
+      <a class="btn btn-disabled">Demnächst verfügbar</a>
+    </div>
+  </div>
+</div>
+
+<div class="section-footer">
+  <p>Nicht sicher welches Angebot zu dir passt? Schreib mir — gemeinsam finden wir den richtigen nächsten Schritt für dich.</p>
+  <a href="mailto:info@soulenergy.one">Kontakt aufnehmen</a>
+</div>
+
+</body>
+</html>
